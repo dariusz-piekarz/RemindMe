@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMake: build RemindMe",
+            "type": "cmake",
+            "command": "build",
+            "targets": [
+                "RemindMe"
+            ],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Run RemindMe",
+            "type": "process",
+            "command": "D:\\Projects\\Cpp\\RemindMe\\build\\RemindMe.exe",
+            "options": {
+                "cwd": "D:\\Projects\\Cpp\\RemindMe\\build",
+                "env": {
+                    "PATH": "C:\\Qt\\6.8.3\\msvc2022_64\\bin;${env:PATH}"
+                }
+            },
+            "problemMatcher": []
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run RemindMe (CMake)",
+            "isDefault": true,
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/RemindMe.exe",
+            "cwd": "${workspaceFolder}/build",
+            "environment": [
+                {
+                    "name": "PATH",
+                    "value": "C:\\Qt\\6.8.3\\msvc2022_64\\bin;${env:PATH}"
+                }
+            ],
+            "externalConsole": false,
+            "stopAtEntry": false,
+            "preLaunchTask": "CMake: build RemindMe"
+        }
+    ]
+}

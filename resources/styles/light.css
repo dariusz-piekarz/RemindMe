@@ -1,0 +1,96 @@
+QMainWindow {
+    background-color: #F5F7FA;
+}
+
+QWidget#sidebar {
+    background-color: #FFFFFF;
+    border-right: 1px solid #D9DEE7;
+}
+
+QStackedWidget#pages {
+    background-color: #F5F7FA;
+}
+
+QLabel {
+    color: #20252B;
+}
+
+QLabel#appTitle {
+    font-size: 22px;
+    font-weight: 700;
+    padding: 8px;
+}
+
+QLabel#pageTitle {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+QPushButton {
+    background-color: transparent;
+    color: #354052;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #E8EDF3;
+}
+
+QPushButton:pressed {
+    background-color: #DCE3EB;
+}
+
+QFrame#dashboardCard {
+    background-color: #FFFFFF;
+    border: 1px solid #D9DEE7;
+    border-radius: 12px;
+}
+
+QLabel#pageSubtitle {
+    color: #667085;
+    font-size: 14px;
+}
+
+QLabel#cardTitle {
+    color: #667085;
+    font-size: 13px;
+}
+
+QLabel#cardValue {
+    color: #20252B;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+QLabel#cardDescription {
+    color: #667085;
+    font-size: 12px;
+}
+
+QPushButton#primaryButton {
+    background-color: #1677FF;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+QPushButton#primaryButton:hover {
+    background-color: #4096FF;
+}
+
+QPushButton[active="true"] {
+    background-color: #E6F4FF;
+    color: #1677FF;
+    font-weight: 600;
+}
+
+QPushButton#closeButton {
+    color: #C62828;
+}
+
+QPushButton#closeButton:hover {
+    background-color: #FFE4E4;
+}
