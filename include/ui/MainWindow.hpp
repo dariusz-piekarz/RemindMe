@@ -2,9 +2,11 @@
 
 #include "core/ExerciseManager.hpp"
 #include "core/ScheduleManager.hpp"
+#include "core/PortalManager.hpp"
 #include "core/ScheduleScheduler.hpp"
 #include "services/ExerciseRepository.hpp"
 #include "services/ScheduleRepository.hpp"
+#include "services/PortalRepository.hpp"
 #include "core/ReminderScheduler.hpp"
 #include "core/AutostartManager.hpp"
 
@@ -17,6 +19,7 @@ class QCloseEvent;
 class QTranslator;
 class DashboardView;
 class ScheduleView;
+class PortalsView;
 class SettingsView;
 
 class MainWindow final : public QMainWindow
@@ -41,10 +44,13 @@ private:
 
     void saveExercises();
     void saveSchedule();
+    void savePortals();
     ReminderScheduler m_scheduler;
     ScheduleScheduler m_scheduleScheduler;
     ScheduleManager m_scheduleManager;
     ScheduleRepository m_scheduleRepository;
+    PortalManager m_portalManager;
+    PortalRepository m_portalRepository;
     AutostartManager m_autostartManager;
 
     void handleReminder();
@@ -73,11 +79,13 @@ private:
     QStackedWidget *m_pages = nullptr;
     DashboardView *m_dashboardView = nullptr;
     ScheduleView *m_scheduleView = nullptr;
+    PortalsView *m_portalsView = nullptr;
     SettingsView *m_settingsView = nullptr;
 
     QPushButton *m_dashboardButton = nullptr;
     QPushButton *m_exercisesButton = nullptr;
     QPushButton *m_scheduleButton = nullptr;
+    QPushButton *m_portalsButton = nullptr;
     QPushButton *m_settingsButton = nullptr;
     QPushButton *m_closeButton = nullptr;
 };

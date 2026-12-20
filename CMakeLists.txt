@@ -17,10 +17,12 @@ add_executable(RemindMe WIN32
 
     include/models/Exercise.hpp
     include/models/ScheduleEntry.hpp
+    include/models/PortalSource.hpp
 
     include/core/ReminderScheduler.hpp
     include/core/ScheduleScheduler.hpp
     include/core/ScheduleManager.hpp
+    include/core/PortalManager.hpp
     include/core/AutostartManager.hpp
     include/core/ExerciseManager.hpp
     include/core/ExerciseSelector.hpp
@@ -30,8 +32,11 @@ add_executable(RemindMe WIN32
     include/ui/ScheduleDialog.hpp
     include/ui/ScheduleView.hpp
     include/ui/SettingsView.hpp
+    include/ui/PortalDialog.hpp
+    include/ui/PortalsView.hpp
     include/services/ExerciseRepository.hpp
     include/services/ScheduleRepository.hpp
+    include/services/PortalRepository.hpp
 
     src/ui/ExerciseTableModel.cpp
     src/ui/ExercisesView.cpp
@@ -39,9 +44,12 @@ add_executable(RemindMe WIN32
     src/ui/ScheduleDialog.cpp
     src/ui/ScheduleView.cpp
     src/ui/SettingsView.cpp
+    src/ui/PortalDialog.cpp
+    src/ui/PortalsView.cpp
     src/core/ReminderScheduler.cpp
     src/core/ScheduleScheduler.cpp
     src/core/ScheduleManager.cpp
+    src/core/PortalManager.cpp
     src/core/AutostartManager.cpp
     src/main.cpp
 
@@ -52,6 +60,7 @@ add_executable(RemindMe WIN32
     src/core/ExerciseSelector.cpp
     src/services/ExerciseRepository.cpp
     src/services/ScheduleRepository.cpp
+    src/services/PortalRepository.cpp
 
     resources/resources.qrc
 )

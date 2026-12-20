@@ -2,6 +2,7 @@
 #include "ui/DashboardView.hpp"
 #include "ui/ExercisesView.hpp"
 #include "ui/ScheduleView.hpp"
+#include "ui/PortalsView.hpp"
 #include "ui/SettingsView.hpp"
 #include "core/ExerciseSelector.hpp"
 
@@ -55,6 +56,13 @@ MainWindow::MainWindow(QWidget *parent)
 
     for (const auto &entry : scheduleEntries) {
         m_scheduleManager.addEntry(entry);
+    }
+
+    const auto portalSources =
+        m_portalRepository.load();
+
+    for (const auto &source : portalSources) {
+        m_portalManager.addSource(source);
     }
 
     m_autostartManager.ensureEnabledOnFirstRun();
@@ -112,6 +120,7 @@ void MainWindow::setupUi()
     m_dashboardButton = new QPushButton(tr("Dashboard"), sidebar);
     m_exercisesButton = new QPushButton(tr("Ćwiczenia"), sidebar);
     m_scheduleButton = new QPushButton(tr("Harmonogram"), sidebar);
+    m_portalsButton = new QPushButton(tr("Portale"), sidebar);
     m_settingsButton = new QPushButton(tr("Ustawienia"), sidebar);
     m_closeButton = new QPushButton(tr("Zamknij"), sidebar);
     m_closeButton->setObjectName("closeButton");
@@ -122,6 +131,7 @@ void MainWindow::setupUi()
     sidebarLayout->addWidget(m_dashboardButton);
     sidebarLayout->addWidget(m_exercisesButton);
     sidebarLayout->addWidget(m_scheduleButton);
+    sidebarLayout->addWidget(m_portalsButton);
 
     sidebarLayout->addStretch();
 
@@ -158,6 +168,18 @@ void MainWindow::setupUi()
 
     m_pages->addWidget(m_scheduleView);
 
+    m_portalsView =
+        new PortalsView(m_portalManager, m_pages);
+
+    connect(
+        m_portalsView,
+        &PortalsView::portalsChanged,
+        this,
+        &MainWindow::savePortals
+    );
+
+    m_pages->addWidget(m_portalsView);
+
     m_settingsView = new SettingsView(
         m_autostartManager.isEnabled(),
         m_darkMode,
@@ -182,10 +204,11 @@ void MainWindow::setupConnections()
             m_dashboardButton,
             m_exercisesButton,
             m_scheduleButton,
+            m_portalsButton,
             m_settingsButton
         };
 
-        for (int i = 0; i < 4; ++i) {
+        for (int i = 0; i < 5; ++i) {
             buttons[i]->setProperty("active", i == index);
 
             buttons[i]->style()->unpolish(buttons[i]);
@@ -203,8 +226,11 @@ void MainWindow::setupConnections()
     connect(m_scheduleButton, &QPushButton::clicked,
             this, [navigate]() { navigate(2); });
 
-    connect(m_settingsButton, &QPushButton::clicked,
+    connect(m_portalsButton, &QPushButton::clicked,
             this, [navigate]() { navigate(3); });
+
+    connect(m_settingsButton, &QPushButton::clicked,
+            this, [navigate]() { navigate(4); });
 
     connect(
         m_closeButton,
@@ -357,6 +383,14 @@ void MainWindow::saveSchedule()
     m_scheduleScheduler.setEntries(
         m_scheduleManager.entries()
     );
+}
+
+void MainWindow::savePortals()
+{
+    if (!m_portalRepository.save(
+            m_portalManager.sources())) {
+        qWarning() << tr("Nie udało się zapisać portali.");
+    }
 }
 
 void MainWindow::handleReminder()

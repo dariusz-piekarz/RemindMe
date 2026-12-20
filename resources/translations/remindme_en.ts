@@ -225,57 +225,67 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="32"/>
-        <location filename="../../src/ui/MainWindow.cpp" line="109"/>
-        <location filename="../../src/ui/MainWindow.cpp" line="409"/>
-        <location filename="../../src/ui/MainWindow.cpp" line="494"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="33"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="117"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="443"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="530"/>
         <source>RemindMe</source>
         <translation>RemindMe</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="112"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="120"/>
         <source>Dashboard</source>
         <translation>Dashboard</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="113"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="121"/>
         <source>Ćwiczenia</source>
         <translation>Exercises</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="114"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="122"/>
         <source>Harmonogram</source>
         <translation>Schedule</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="115"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="123"/>
+        <source>Portale</source>
+        <translation>Portals</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/MainWindow.cpp" line="124"/>
         <source>Ustawienia</source>
         <translation>Settings</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="116"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="125"/>
         <source>Zamknij</source>
         <translation>Close</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="291"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="317"/>
         <source>Nie można załadować motywu.</source>
         <translation>Unable to load the theme.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="305"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="331"/>
         <source>Nie można załadować tłumaczenia.</source>
         <translation>Unable to load the translation.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="343"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="369"/>
         <source>Nie udało się zapisać ćwiczeń.</source>
         <translation>Unable to save exercises.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="353"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="379"/>
         <source>Nie udało się zapisać harmonogramu.</source>
         <translation>Unable to save the schedule.</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/MainWindow.cpp" line="392"/>
+        <source>Nie udało się zapisać portali.</source>
+        <translation>Unable to save portals.</translation>
     </message>
     <message>
         <source>Czas na ćwiczenia!
@@ -288,7 +298,7 @@
 2. %2</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="375"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="409"/>
         <source>Czas na ćwiczenia!
 
 </source>
@@ -297,41 +307,254 @@
 </translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="379"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="413"/>
         <source>%1. %2
 </source>
         <translation>%1. %2
 </translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="427"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="461"/>
         <source>Ćwiczenie oznaczono jako wykonane.</source>
         <translation>Exercise marked as done.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="435"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="470"/>
         <source>Przypomnienie odłożono na 10 minut.</source>
         <translation>Reminder snoozed for 10 minutes.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="446"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="482"/>
         <source>Przypomnienia ćwiczeń zostały wstrzymane.</source>
         <translation>Exercise reminders paused.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="447"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="483"/>
         <source>Przypomnienia ćwiczeń zostały wznowione.</source>
         <translation>Exercise reminders resumed.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="498"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="534"/>
         <source>Otwórz RemindMe</source>
         <translation>Open RemindMe</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="499"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="535"/>
         <source>Zakończ</source>
         <translation>Quit</translation>
+    </message>
+</context>
+<context>
+    <name>PortalDialog</name>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="16"/>
+        <source>Portal</source>
+        <translation>Portal</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="32"/>
+        <source>Np. Multikino</source>
+        <translation>E.g. Multikino</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="42"/>
+        <source>Np. While She Sleeps</source>
+        <translation>E.g. While She Sleeps</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="46"/>
+        <source>Filmy</source>
+        <translation>Movies</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="47"/>
+        <source>Książki</source>
+        <translation>Books</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="48"/>
+        <source>Koncerty</source>
+        <translation>Concerts</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="49"/>
+        <source>Ogłoszenia</source>
+        <translation>Listings</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="51"/>
+        <source>Komiksy / Manga</source>
+        <translation>Comics / Manga</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="54"/>
+        <source>Inne</source>
+        <translation>Other</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="56"/>
+        <source>Aktywne</source>
+        <translation>Active</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="59"/>
+        <source>Nazwa:</source>
+        <translation>Name:</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="60"/>
+        <source>Adres URL:</source>
+        <translation>URL:</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="62"/>
+        <source>Fraza wyszukiwania:</source>
+        <translation>Search phrase:</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="65"/>
+        <source>Kategoria:</source>
+        <translation>Category:</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="77"/>
+        <source>Zapisz</source>
+        <translation>Save</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="79"/>
+        <source>Anuluj</source>
+        <translation>Cancel</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="98"/>
+        <location filename="../../src/ui/PortalDialog.cpp" line="109"/>
+        <location filename="../../src/ui/PortalDialog.cpp" line="118"/>
+        <source>Błąd</source>
+        <translation>Error</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="99"/>
+        <source>Nazwa portalu nie może być pusta.</source>
+        <translation>Portal name cannot be empty.</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="110"/>
+        <source>Podaj poprawny adres http lub https.</source>
+        <translation>Enter a valid http or https URL.</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalDialog.cpp" line="119"/>
+        <source>Podaj frazę wyszukiwania.</source>
+        <translation>Enter a search phrase.</translation>
+    </message>
+</context>
+<context>
+    <name>PortalsView</name>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="32"/>
+        <source>Portale</source>
+        <translation>Portals</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="38"/>
+        <source>Kategoria:</source>
+        <translation>Category:</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="43"/>
+        <source>Wszystkie</source>
+        <translation>All</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="44"/>
+        <source>Filmy</source>
+        <translation>Movies</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="45"/>
+        <source>Książki</source>
+        <translation>Books</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="46"/>
+        <source>Koncerty</source>
+        <translation>Concerts</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="47"/>
+        <source>Ogłoszenia</source>
+        <translation>Listings</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="49"/>
+        <source>Komiksy / Manga</source>
+        <translation>Comics / Manga</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="52"/>
+        <source>Inne</source>
+        <translation>Other</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="62"/>
+        <source>Nazwa</source>
+        <translation>Name</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="63"/>
+        <source>Kategoria</source>
+        <translation>Category</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="64"/>
+        <source>Adres URL</source>
+        <translation>URL</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="65"/>
+        <source>Fraza wyszukiwania</source>
+        <translation>Search phrase</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="66"/>
+        <source>Aktywne</source>
+        <translation>Active</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="85"/>
+        <source>Dodaj portal</source>
+        <translation>Add portal</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="88"/>
+        <source>Edytuj</source>
+        <translation>Edit</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="89"/>
+        <source>Usuń</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="171"/>
+        <source>Tak</source>
+        <translation>Yes</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="171"/>
+        <source>Nie</source>
+        <translation>No</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="237"/>
+        <source>Usuwanie portalu</source>
+        <translation>Delete portal</translation>
+    </message>
+    <message>
+        <location filename="../../src/ui/PortalsView.cpp" line="238"/>
+        <source>Czy na pewno usunąć zaznaczony portal?</source>
+        <translation>Delete the selected portal?</translation>
     </message>
 </context>
 <context>
