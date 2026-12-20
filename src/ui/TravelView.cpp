@@ -532,7 +532,7 @@ void TravelView::setupUi()
     leftLayout->addWidget(m_tripList);
 
     auto *tripButtons = new QHBoxLayout();
-    m_addTripButton = 
+    m_addTripButton =
         new QPushButton(tr("Dodaj"), leftPanel);
     m_addTripButton->setObjectName("primaryButton");
     m_editTripButton =
