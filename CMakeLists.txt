@@ -9,7 +9,7 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(CMAKE_AUTORCC ON)
 
-find_package(Qt6 REQUIRED COMPONENTS Widgets LinguistTools)
+find_package(Qt6 REQUIRED COMPONENTS Widgets LinguistTools SvgWidgets Network)
 
 add_executable(RemindMe WIN32
     include/ui/MainWindow.hpp
@@ -18,11 +18,14 @@ add_executable(RemindMe WIN32
     include/models/Exercise.hpp
     include/models/ScheduleEntry.hpp
     include/models/PortalSource.hpp
+    include/models/TravelTrip.hpp
 
     include/core/ReminderScheduler.hpp
     include/core/ScheduleScheduler.hpp
     include/core/ScheduleManager.hpp
     include/core/PortalManager.hpp
+    include/core/PortalScheduler.hpp
+    include/core/TravelManager.hpp
     include/core/AutostartManager.hpp
     include/core/ExerciseManager.hpp
     include/core/ExerciseSelector.hpp
@@ -34,9 +37,16 @@ add_executable(RemindMe WIN32
     include/ui/SettingsView.hpp
     include/ui/PortalDialog.hpp
     include/ui/PortalsView.hpp
+    include/ui/TravelTripDialog.hpp
+    include/ui/TravelExpenseDialog.hpp
+    include/ui/PhotoPopup.hpp
+    include/ui/TravelView.hpp
     include/services/ExerciseRepository.hpp
     include/services/ScheduleRepository.hpp
     include/services/PortalRepository.hpp
+    include/services/PortalChecker.hpp
+    include/services/TravelRepository.hpp
+    include/services/ExifGpsReader.hpp
 
     src/ui/ExerciseTableModel.cpp
     src/ui/ExercisesView.cpp
@@ -46,10 +56,17 @@ add_executable(RemindMe WIN32
     src/ui/SettingsView.cpp
     src/ui/PortalDialog.cpp
     src/ui/PortalsView.cpp
+    src/ui/TravelTripDialog.cpp
+    src/ui/TravelExpenseDialog.cpp
+    src/ui/PhotoPopup.cpp
+    src/ui/TravelView.cpp
+    src/ui/TravelViewMethods.cpp
     src/core/ReminderScheduler.cpp
     src/core/ScheduleScheduler.cpp
     src/core/ScheduleManager.cpp
     src/core/PortalManager.cpp
+    src/core/PortalScheduler.cpp
+    src/core/TravelManager.cpp
     src/core/AutostartManager.cpp
     src/main.cpp
 
@@ -61,13 +78,19 @@ add_executable(RemindMe WIN32
     src/services/ExerciseRepository.cpp
     src/services/ScheduleRepository.cpp
     src/services/PortalRepository.cpp
+    src/services/PortalChecker.cpp
+    src/services/TravelRepository.cpp
+    src/services/ExifGpsReader.cpp
 
     resources/resources.qrc
 )
 
 
 target_include_directories(RemindMe PRIVATE include)
-target_link_libraries(RemindMe PRIVATE Qt6::Widgets)
+target_link_libraries(
+    RemindMe
+    PRIVATE Qt6::Widgets Qt6::SvgWidgets Qt6::Network
+)
 
 qt_add_translations(
     RemindMe
