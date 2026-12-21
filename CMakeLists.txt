@@ -76,6 +76,22 @@ target_link_libraries(
     PRIVATE Qt6::Widgets Qt6::Network
 )
 
+if(WIN32)
+    add_custom_command(
+        TARGET RemindMe
+        POST_BUILD
+        COMMAND Qt6::windeployqt
+            "$<TARGET_FILE:RemindMe>"
+            --dir "$<TARGET_FILE_DIR:RemindMe>"
+            --libdir .
+            --plugindir plugins
+            --translationdir translations
+            --force
+        WORKING_DIRECTORY "$<TARGET_FILE_DIR:RemindMe>"
+        COMMENT "Deploying Qt runtime dependencies"
+    )
+endif()
+
 qt_add_translations(
     RemindMe
     TS_FILES resources/translations/remindme_en.ts
