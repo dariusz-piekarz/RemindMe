@@ -29,14 +29,6 @@
         <translation>Today&apos;s exercises</translation>
     </message>
     <message>
-        <source>5 ćwiczeń</source>
-        <translation type="vanished">5 exercises</translation>
-    </message>
-    <message>
-        <source>Twój zestaw na dzisiaj</source>
-        <translation type="vanished">Your set for today</translation>
-    </message>
-    <message>
         <location filename="../../src/ui/DashboardView.cpp" line="102"/>
         <source>Aktywne ćwiczenia w bazie</source>
         <translation>Active exercises in the database</translation>
@@ -225,95 +217,75 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="34"/>
-        <location filename="../../src/ui/MainWindow.cpp" line="144"/>
-        <location filename="../../src/ui/MainWindow.cpp" line="546"/>
-        <location filename="../../src/ui/MainWindow.cpp" line="633"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="33"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="143"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="470"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="557"/>
         <source>RemindMe</source>
         <translation>RemindMe</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="108"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="107"/>
         <source>Portal %1: znaleziono „%2”.</source>
         <translation>Portal %1: found “%2”.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="147"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="146"/>
         <source>Dashboard</source>
         <translation>Dashboard</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="148"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="147"/>
         <source>Ćwiczenia</source>
         <translation>Exercises</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="149"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="148"/>
         <source>Harmonogram</source>
         <translation>Schedule</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="150"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="149"/>
         <source>Portale</source>
         <translation>Portals</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="151"/>
-        <source>Podróże</source>
-        <translation>Travels</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="152"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="150"/>
         <source>Ustawienia</source>
         <translation>Settings</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="153"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="151"/>
         <source>Zamknij</source>
         <translation>Close</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="411"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="343"/>
         <source>Nie można załadować motywu.</source>
         <translation>Unable to load the theme.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="425"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="357"/>
         <source>Nie można załadować tłumaczenia.</source>
         <translation>Unable to load the translation.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="463"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="395"/>
         <source>Nie udało się zapisać ćwiczeń.</source>
         <translation>Unable to save exercises.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="473"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="405"/>
         <source>Nie udało się zapisać harmonogramu.</source>
         <translation>Unable to save the schedule.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="486"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="418"/>
         <source>Nie udało się zapisać portali.</source>
         <translation>Unable to save portals.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="495"/>
-        <source>Nie udało się zapisać podróży.</source>
-        <translation>Unable to save travels.</translation>
-    </message>
-    <message>
-        <source>Czas na ćwiczenia!
-
-1. %1
-2. %2</source>
-        <translation type="vanished">Time for exercises!
-
-1. %1
-2. %2</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="512"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="436"/>
         <source>Czas na ćwiczenia!
 
 </source>
@@ -322,109 +294,41 @@
 </translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="516"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="440"/>
         <source>%1. %2
 </source>
         <translation>%1. %2
 </translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="564"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="488"/>
         <source>Ćwiczenie oznaczono jako wykonane.</source>
         <translation>Exercise marked as done.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="573"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="497"/>
         <source>Przypomnienie odłożono na 10 minut.</source>
         <translation>Reminder snoozed for 10 minutes.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="585"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="509"/>
         <source>Przypomnienia ćwiczeń zostały wstrzymane.</source>
         <translation>Exercise reminders paused.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="586"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="510"/>
         <source>Przypomnienia ćwiczeń zostały wznowione.</source>
         <translation>Exercise reminders resumed.</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="637"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="561"/>
         <source>Otwórz RemindMe</source>
         <translation>Open RemindMe</translation>
     </message>
     <message>
-        <location filename="../../src/ui/MainWindow.cpp" line="638"/>
+        <location filename="../../src/ui/MainWindow.cpp" line="562"/>
         <source>Zakończ</source>
         <translation>Quit</translation>
-    </message>
-</context>
-<context>
-    <name>PhotoPopup</name>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="17"/>
-        <source>Zdjęcie</source>
-        <translation>Photo</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="38"/>
-        <source>Notatka do zdjęcia</source>
-        <translation>Photo note</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="44"/>
-        <source>Hotel</source>
-        <translation>Hotel</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="45"/>
-        <source>Wynajem auta</source>
-        <translation>Car rental</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="46"/>
-        <source>Transport</source>
-        <translation>Transport</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="47"/>
-        <source>Jedzenie</source>
-        <translation>Food</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="48"/>
-        <source>Bilety</source>
-        <translation>Tickets</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="49"/>
-        <source>Inne</source>
-        <translation>Other</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="69"/>
-        <source>Notatka:</source>
-        <translation>Note:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="70"/>
-        <source>Kategoria kosztu:</source>
-        <translation>Expense category:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="71"/>
-        <source>Kwota:</source>
-        <translation>Amount:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="72"/>
-        <source>Waluta:</source>
-        <translation>Currency:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/PhotoPopup.cpp" line="73"/>
-        <source>Data kosztu:</source>
-        <translation>Expense date:</translation>
     </message>
 </context>
 <context>
@@ -839,397 +743,6 @@
         <location filename="../../src/ui/SettingsView.cpp" line="98"/>
         <source>Liczba ćwiczeń w przypomnieniu:</source>
         <translation>Exercises per reminder:</translation>
-    </message>
-</context>
-<context>
-    <name>TravelExpenseDialog</name>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="16"/>
-        <source>Koszt wycieczki</source>
-        <translation>Trip expense</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="32"/>
-        <source>Hotel</source>
-        <translation>Hotel</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="33"/>
-        <source>Wynajem auta</source>
-        <translation>Car rental</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="34"/>
-        <source>Transport</source>
-        <translation>Transport</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="35"/>
-        <source>Jedzenie</source>
-        <translation>Food</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="36"/>
-        <source>Bilety</source>
-        <translation>Tickets</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="37"/>
-        <source>Inne</source>
-        <translation>Other</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="42"/>
-        <source>Np. Hotel nad morzem</source>
-        <translation>E.g. Hotel by the sea</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="63"/>
-        <source>Kategoria:</source>
-        <translation>Category:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="64"/>
-        <source>Opis:</source>
-        <translation>Description:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="65"/>
-        <source>Kwota:</source>
-        <translation>Amount:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="66"/>
-        <source>Waluta:</source>
-        <translation>Currency:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="67"/>
-        <source>Data:</source>
-        <translation>Date:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="78"/>
-        <source>Zapisz</source>
-        <translation>Save</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="80"/>
-        <source>Anuluj</source>
-        <translation>Cancel</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="90"/>
-        <source>Błąd</source>
-        <translation>Error</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelExpenseDialog.cpp" line="91"/>
-        <source>Opis kosztu nie może być pusty.</source>
-        <translation>Expense description cannot be empty.</translation>
-    </message>
-</context>
-<context>
-    <name>TravelTripDialog</name>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="15"/>
-        <source>Wycieczka</source>
-        <translation>Trip</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="31"/>
-        <source>Np. Sardynia 2026</source>
-        <translation>E.g. Sardinia 2026</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="44"/>
-        <source>Opis wycieczki</source>
-        <translation>Trip description</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="48"/>
-        <source>Nazwa:</source>
-        <translation>Name:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="49"/>
-        <source>Data rozpoczęcia:</source>
-        <translation>Start date:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="50"/>
-        <source>Data zakończenia:</source>
-        <translation>End date:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="51"/>
-        <source>Opis:</source>
-        <translation>Description:</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="62"/>
-        <source>Zapisz</source>
-        <translation>Save</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="64"/>
-        <source>Anuluj</source>
-        <translation>Cancel</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="74"/>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="84"/>
-        <source>Błąd</source>
-        <translation>Error</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="75"/>
-        <source>Nazwa wycieczki nie może być pusta.</source>
-        <translation>Trip name cannot be empty.</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelTripDialog.cpp" line="85"/>
-        <source>Data zakończenia nie może być wcześniejsza.</source>
-        <translation>End date cannot be earlier.</translation>
-    </message>
-</context>
-<context>
-    <name>TravelView</name>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="527"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1210"/>
-        <source>Podróże</source>
-        <translation>Travels</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="536"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1219"/>
-        <source>Dodaj</source>
-        <translation>Add</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="539"/>
-        <location filename="../../src/ui/TravelView.cpp" line="659"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1222"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1341"/>
-        <source>Edytuj</source>
-        <translation>Edit</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="541"/>
-        <location filename="../../src/ui/TravelView.cpp" line="612"/>
-        <location filename="../../src/ui/TravelView.cpp" line="661"/>
-        <location filename="../../src/ui/TravelView.cpp" line="699"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1224"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1294"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1343"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1381"/>
-        <source>Usuń</source>
-        <translation>Delete</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="562"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1245"/>
-        <source>−</source>
-        <translation>−</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="564"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1247"/>
-        <source>+</source>
-        <translation>+</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="572"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1255"/>
-        <source>© OpenStreetMap contributors</source>
-        <translation>© OpenStreetMap contributors</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="578"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1260"/>
-        <source>Mapa</source>
-        <translation>Map</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="587"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1269"/>
-        <source>Zdjęcie</source>
-        <translation>Photo</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="588"/>
-        <location filename="../../src/ui/TravelView.cpp" line="638"/>
-        <location filename="../../src/ui/TravelView.cpp" line="677"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1270"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1320"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1359"/>
-        <source>Data</source>
-        <translation>Date</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="589"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1271"/>
-        <source>Lokalizacja</source>
-        <translation>Location</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="590"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1272"/>
-        <source>Przybliżona</source>
-        <translation>Approximate</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="591"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1273"/>
-        <source>Ścieżka</source>
-        <translation>Path</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="609"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1291"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1842"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="277"/>
-        <source>Dodaj zdjęcia</source>
-        <translation>Add photos</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="617"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1299"/>
-        <source>Zdjęcia</source>
-        <translation>Photos</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="634"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1316"/>
-        <source>Kategoria</source>
-        <translation>Category</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="635"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1317"/>
-        <source>Opis</source>
-        <translation>Description</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="636"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1318"/>
-        <source>Kwota</source>
-        <translation>Amount</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="637"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1319"/>
-        <source>Waluta</source>
-        <translation>Currency</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="656"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1338"/>
-        <source>Dodaj koszt</source>
-        <translation>Add expense</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="668"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1350"/>
-        <source>Koszty</source>
-        <translation>Expenses</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="678"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1360"/>
-        <source>Notatka</source>
-        <translation>Note</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="696"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1378"/>
-        <source>Dodaj notatkę</source>
-        <translation>Add note</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="704"/>
-        <location filename="../../src/ui/TravelView.cpp" line="1386"/>
-        <source>Notatki</source>
-        <translation>Notes</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1626"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="60"/>
-        <source>Tak</source>
-        <translation>Yes</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1626"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="60"/>
-        <source>Nie</source>
-        <translation>No</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1728"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="182"/>
-        <source>Wyprawa: %1</source>
-        <translation>Trip: %1</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1735"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="190"/>
-        <source>Miesiąc: %1</source>
-        <translation>Month: %1</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1745"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="201"/>
-        <source>Rok: %1</source>
-        <translation>Year: %1</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1756"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="159"/>
-        <source>0</source>
-        <translation>0</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1817"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="252"/>
-        <source>Usuwanie wycieczki</source>
-        <translation>Delete trip</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1818"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="253"/>
-        <source>Czy na pewno usunąć zaznaczoną wycieczkę?</source>
-        <translation>Delete the selected trip?</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1844"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="279"/>
-        <source>Zdjęcia (*.jpg *.jpeg *.png *.webp)</source>
-        <translation>Photos (*.jpg *.jpeg *.png *.webp)</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1872"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="307"/>
-        <source>Brak lokalizacji GPS</source>
-        <translation>GPS location missing</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="1873"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="308"/>
-        <source>Zdjęcie nie ma danych GPS. Kliknij miejsce na mapie, aby ustawić przybliżoną lokalizację.</source>
-        <translation>Photo has no GPS data. Click a location on the map to set an approximate position.</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="2080"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="514"/>
-        <source>Nowa notatka</source>
-        <translation>New note</translation>
-    </message>
-    <message>
-        <location filename="../../src/ui/TravelView.cpp" line="2081"/>
-        <location filename="../../src/ui/TravelViewMethods.cpp" line="515"/>
-        <source>Treść notatki:</source>
-        <translation>Note text:</translation>
     </message>
 </context>
 </TS>

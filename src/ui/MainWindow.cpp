@@ -3,7 +3,6 @@
 #include "ui/ExercisesView.hpp"
 #include "ui/ScheduleView.hpp"
 #include "ui/PortalsView.hpp"
-#include "ui/TravelView.hpp"
 #include "ui/SettingsView.hpp"
 #include "core/ExerciseSelector.hpp"
 
@@ -148,7 +147,6 @@ void MainWindow::setupUi()
     m_exercisesButton = new QPushButton(tr("Ćwiczenia"), sidebar);
     m_scheduleButton = new QPushButton(tr("Harmonogram"), sidebar);
     m_portalsButton = new QPushButton(tr("Portale"), sidebar);
-    m_travelButton = new QPushButton(tr("Podróże"), sidebar);
     m_settingsButton = new QPushButton(tr("Ustawienia"), sidebar);
     m_closeButton = new QPushButton(tr("Zamknij"), sidebar);
     m_closeButton->setObjectName("closeButton");
@@ -160,7 +158,6 @@ void MainWindow::setupUi()
     sidebarLayout->addWidget(m_exercisesButton);
     sidebarLayout->addWidget(m_scheduleButton);
     sidebarLayout->addWidget(m_portalsButton);
-    sidebarLayout->addWidget(m_travelButton);
 
     sidebarLayout->addStretch();
 
@@ -209,10 +206,6 @@ void MainWindow::setupUi()
 
     m_pages->addWidget(m_portalsView);
 
-    m_travelPlaceholder =
-        new QWidget(m_pages);
-    m_pages->addWidget(m_travelPlaceholder);
-
     m_settingsView = new SettingsView(
         m_autostartManager.isEnabled(),
         m_darkMode,
@@ -231,12 +224,6 @@ void MainWindow::setupUi()
 void MainWindow::setupConnections()
 {
     const auto navigate = [this](int index) {
-        if (index == 4) {
-            ensureTravelView();
-        } else {
-            releaseTravelView();
-        }
-
         m_pages->setCurrentIndex(index);
 
         QPushButton *buttons[] = {
@@ -244,11 +231,10 @@ void MainWindow::setupConnections()
             m_exercisesButton,
             m_scheduleButton,
             m_portalsButton,
-            m_travelButton,
             m_settingsButton
         };
 
-        for (int i = 0; i < 6; ++i) {
+        for (int i = 0; i < 5; ++i) {
             buttons[i]->setProperty("active", i == index);
 
             buttons[i]->style()->unpolish(buttons[i]);
@@ -269,11 +255,8 @@ void MainWindow::setupConnections()
     connect(m_portalsButton, &QPushButton::clicked,
             this, [navigate]() { navigate(3); });
 
-    connect(m_travelButton, &QPushButton::clicked,
-            this, [navigate]() { navigate(4); });
-
     connect(m_settingsButton, &QPushButton::clicked,
-            this, [navigate]() { navigate(5); });
+            this, [navigate]() { navigate(4); });
 
     connect(
         m_closeButton,
@@ -346,57 +329,6 @@ void MainWindow::setupConnections()
     );
 
     navigate(0);
-}
-
-void MainWindow::ensureTravelView()
-{
-    if (m_travelView) {
-        return;
-    }
-
-    if (!m_travelLoaded) {
-        const auto trips =
-            m_travelRepository.load();
-
-        for (const auto &trip : trips) {
-            m_travelManager.addTrip(trip);
-        }
-
-        m_travelLoaded = true;
-    }
-
-    m_travelView =
-        new TravelView(m_travelManager, m_pages);
-
-    connect(
-        m_travelView,
-        &TravelView::travelChanged,
-        this,
-        &MainWindow::saveTravel
-    );
-
-    if (m_travelPlaceholder) {
-        m_pages->removeWidget(m_travelPlaceholder);
-        delete m_travelPlaceholder;
-        m_travelPlaceholder = nullptr;
-    }
-
-    m_pages->insertWidget(4, m_travelView);
-}
-
-void MainWindow::releaseTravelView()
-{
-    if (!m_travelView) {
-        return;
-    }
-
-    m_pages->removeWidget(m_travelView);
-    delete m_travelView;
-    m_travelView = nullptr;
-
-    m_travelPlaceholder =
-        new QWidget(m_pages);
-    m_pages->insertWidget(4, m_travelPlaceholder);
 }
 
 void MainWindow::applyStyle(bool darkMode)
@@ -486,14 +418,6 @@ void MainWindow::savePortals()
         qWarning() << tr("Nie udało się zapisać portali.");
     }
 
-}
-
-void MainWindow::saveTravel()
-{
-    if (!m_travelRepository.save(
-            m_travelManager.trips())) {
-        qWarning() << tr("Nie udało się zapisać podróży.");
-    }
 }
 
 void MainWindow::handleReminder()

@@ -3,7 +3,4 @@
         <file alias="dark.qss">styles/dark.css</file>
         <file alias="light.qss">styles/light.css</file>
     </qresource>
-    <qresource prefix="/maps">
-        <file alias="world.svg">maps/world.svg</file>
-    </qresource>
 </RCC>
